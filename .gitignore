@@ -1,0 +1,5 @@
+bin/
+obj/
+.vs/
+*.user
+AnnualLeave/App_Data/
